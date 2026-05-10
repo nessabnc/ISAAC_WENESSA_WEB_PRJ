@@ -1,0 +1,280 @@
+body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f5f7fb;
+    color: #1e1e1e;
+}
+
+.topbar {
+    background-color: #0A316C;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+}
+
+.logo img {
+    width: 170px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #81ECEC;
+}
+
+.hero {
+    min-height: 85vh;
+    background: linear-gradient(
+        120deg,
+        #0A316C 58%,
+        #091f42 58%
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px;
+    gap: 50px;
+}
+
+.hero-left {
+    width: 50%;
+    color: white;
+}
+
+.department-label {
+    letter-spacing: 2px;
+    font-size: 13px;
+    color: #81ECEC;
+}
+
+.hero-left h1 {
+    font-size: 58px;
+    font-family: 'Montserrat', sans-serif;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.hero-left p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 30px;
+    background-color: #FDCB6E;
+    color: #0A316C;
+    text-decoration: none;
+    padding: 14px 26px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+
+.quick-links {
+    display: flex;
+    gap: 30px;
+    padding: 60px;
+    margin-top: -80px;
+}
+
+.quick-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+    flex: 1;
+}
+
+.quick-card h3 {
+    color: #0A316C;
+}
+
+.presentation {
+    padding: 60px;
+}
+
+.presentation h2 {
+    color: #0A316C;
+    font-size: 38px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.presentation p,
+.presentation li {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.annales-title {
+    background-color: #0A316C;
+    color: white;
+    margin: 0;
+    padding: 60px;
+    font-size: 42px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.annales-box {
+    margin: 50px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+table a {
+    color: black;
+    text-decoration: none;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #f1f5fb;
+    color: #0A316C;
+    text-align: left;
+    padding: 15px;
+}
+
+td {
+    padding: 15px;
+    border-top: 1px solid #e5e5e5;
+}
+
+tr:hover {
+    background-color: #f8fbff;
+}
+
+.enseignants-section {
+    padding: 60px;
+}
+
+.enseignants-section h2 {
+    color: #0A316C;
+    font-size: 42px;
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 40px;
+}
+
+.enseignants-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.enseignant-card {
+    background-color: white;
+    width: 300px;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.enseignant-card:hover {
+    background-color: #f5f7fb;
+}
+
+.enseignant-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    object-position: top;
+}
+
+.enseignant-card h3 {
+    color: #0A316C;
+    padding: 20px 20px 5px 20px;
+    margin: 0;
+}
+
+.enseignant-card p {
+    padding: 0 20px 15px 20px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+footer {
+    background-color: #0A316C;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 60px;
+}
+
+@media(max-width:900px) {
+
+.hero {
+    flex-direction: column;
+}
+
+.hero-left,
+.hero-right {
+    width: 100%;
+}
+
+.quick-links {
+    flex-direction: column;
+}
+
+.topbar {
+    flex-direction: column;
+    gap: 20px;
+}
+
+}
+.full-width {
+    width: 70%;
+}
+.question-box {
+    margin: 60px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.question-box h2 {
+    color: #0A316C;
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 15px;
+}
+
+.question-box p {
+    margin-bottom: 25px;
+}
+
+.question-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.question-box input,
+.question-box textarea {
+    padding: 14px;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.question-box button {
+    width: 160px;
+    background-color: #FDCB6E;
+    color: #0A316C;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
